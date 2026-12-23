@@ -1,0 +1,29 @@
+{
+  "FileVersion": 3,
+  "Version": 0,
+  "VersionName": "0.2.8",
+  "SemVersion": "0.2.8",
+  "GameVersion": ">=523335",
+  "FriendlyName": "火车电磁弹射系统",
+  "Description": "Automatic train routing between ordinary timetable stops via electromagnetic launchers and four-berth gravity receivers.",
+  "Category": "Modding",
+  "CreatedBy": "SkyRail",
+  "CanContainContent": true,
+  "EnabledByDefault": true,
+  "Installed": false,
+  "IsBetaVersion": true,
+  "Plugins": [
+    {
+      "Name": "SML",
+      "Enabled": true,
+      "SemVersion": ">=3.12.1"
+    }
+  ],
+  "Modules": [
+    {
+      "Name": "SkyRail",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
